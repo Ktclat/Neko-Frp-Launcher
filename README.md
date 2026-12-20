@@ -2,7 +2,7 @@
 
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
 ![Framework](https://img.shields.io/badge/Framework-.NET%208.0-purple)
-![License](https://img.shields.io/badge/License-MIT-green)
+![License](https://img.shields.io/badge/License-MITNC--1.0-red)
 
 **[English](#-english) | [简体中文](#-简体中文)**
 
@@ -55,7 +55,7 @@ dotnet publish -c Release -r win-x64 --self-contained -p:PublishSingleFile=true
 ```
 ## 📜 License
 
-* Licensed under the [MIT License](LICENSE).
+* Original project code is licensed under [MITNC-1.0](LICENSE). Bundled or upstream components retain their own licenses.
 
 ## ❤️ Credits
 
@@ -111,9 +111,11 @@ dotnet publish -c Release -r win-x64 --self-contained -p:PublishSingleFile=true
 ```
 
 ## 📜协议
-* 本项目遵循 MIT 开源协议。
+* 本项目自有内容采用 [MITNC-1.0](LICENSE)；frp 等第三方组件许可不变。
 
 ## ❤️致谢
 
 * 核心基于 **[fatedier/frp](https://github.com/fatedier/frp)**。
 * 感谢开源社区。
+
+本仓库中 Ktclat 有权重新授权的原创内容，自本次变更起采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE，排除 Anthropic 及其相关方，不是 OSI 开源许可证）。第三方内容仍适用各自原许可；已按 MIT 发布的历史版本不受影响。
